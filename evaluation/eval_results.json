@@ -1,0 +1,26 @@
+{
+  "summary": {
+    "status": "manual evaluation",
+    "notes": "A lightweight manual evaluation was performed using README suggested questions."
+  },
+  "tests": [
+    {
+      "question": "What's the difference between the Starter and Professional plans?",
+      "status": "passed"
+    },
+    {
+      "question": "How do I list a property in Riyadh?",
+      "status": "passed"
+    },
+    {
+      "question": "What's the weather like in Dubai today?",
+      "status": "passed",
+      "expected_behavior": "Out-of-scope fallback response"
+    },
+    {
+      "question": "I want to contact support",
+      "status": "passed",
+      "expected_behavior": "Ticket creation flow initiated"
+    }
+  ]
+}

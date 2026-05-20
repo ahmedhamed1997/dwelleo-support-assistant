@@ -1,0 +1,37 @@
+[
+  {
+    "ticket_id": "DWL-BBF27AD7",
+    "name": "Jane Doe",
+    "email": "jane@example.com",
+    "issue": "Cannot log in",
+    "created_at": "2026-05-20T13:11:28.792675+00:00"
+  },
+  {
+    "ticket_id": "DWL-50374BF8",
+    "name": "Jane Doe",
+    "email": "jane@example.com",
+    "issue": "I have a login issue",
+    "created_at": "2026-05-20T13:13:43.364652+00:00"
+  },
+  {
+    "ticket_id": "DW-1003",
+    "name": "Jane Doe",
+    "email": "jane@example.com",
+    "issue": "My login is broken and I cannot access my dashboard",
+    "created_at": "2026-05-20T16:31:34.187441+00:00"
+  },
+  {
+    "ticket_id": "DW-1004",
+    "name": "Jane Doe",
+    "email": "jane@test.com",
+    "issue": "My login isnt working",
+    "created_at": "2026-05-20T16:32:11.388165+00:00"
+  },
+  {
+    "ticket_id": "DW-1005",
+    "name": "Ahmed Mousa",
+    "email": "email@test.io",
+    "issue": "I forgot my password and don't have access to my 2FA device \u2014 what now?",
+    "created_at": "2026-05-20T16:41:51.621105+00:00"
+  }
+]
